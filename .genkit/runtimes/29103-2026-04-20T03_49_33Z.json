@@ -1,0 +1,8 @@
+{
+  "id": "29103-3100",
+  "pid": 29103,
+  "reflectionServerUrl": "http://127.0.0.1:3100",
+  "timestamp": "2026-04-20T03_49_33Z",
+  "genkitVersion": "go/1.4.0",
+  "reflectionApiSpecVersion": 1
+}
